@@ -6,8 +6,8 @@ class Languette < Formula
   # url and sha256 are written by languette's publish workflow on each
   # release (.github/workflows/publish.yml, job `homebrew`); don't bump
   # them by hand.
-  url "https://github.com/mark-brannan/languette/archive/refs/tags/v0.0.30.tar.gz"
-  sha256 "1cb2ff941ed61e54756940a923078f7d6a00c4449aee3942b74f50d2e3ab398f"
+  url "https://github.com/mark-brannan/languette/archive/refs/tags/v0.0.31.tar.gz"
+  sha256 "f627c0a802871b5dd552866c8ab6561e256ec7807ff52e38aec2b675234d68b8"
   license "AGPL-3.0-or-later"
 
   depends_on "gh"
